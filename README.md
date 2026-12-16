@@ -1,46 +1,36 @@
-
-<div style="text-align: center;">
-  <img src="https://github.com/Muhammad-Abdullah2000/Muhammad-Abdullah2000/blob/main/Github%20Banner.png" alt="Banner" style="width: 100%; max-width: 800px;">
-</div>
-
-<h1 align="center">Hello 👋, I'm Muhammad Abdullah</h1>
-<h3 align="center">A passionate Software Engineer from Pakistan.</h3>
-
-<p align="left"> I am Muhammad Abdullah from Pakistan. I am a Software Engineer with expertise in Web Development. I have professional experience in MERN Stack development, UI/UX Designing, and Software Development. </p>
-
-<img align="right" alt="coding" width="350" src="https://camo.githubusercontent.com/10b2d4e80487e1d9cd086ce8619e15740a1bd22c6462f6be13df93ee684deb7b/68747470733a2f2f616e616c7974696373696e6469616d61672e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031382f31322f646576656c6f7065722d6472696262626c652e676966">
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=muhammad-abdullah2000&label=Profile%20views&color=0e75b6&style=flat" alt="muhammad-abdullah2000" /> </p>
-
-- 🌱 I’m currently learning **Next.js, Chrome Extension Development**
-
-- 📫 How to reach me **mabdullah5833@gmail.com**
-
-- ⚡ Fun fact **I think I am funny**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/@mabdullah5833" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="@mabdullah5833" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/www.linkedin.com/in/muhammad-abdullah-3a0490213" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/muhammad-abdullah-3a0490213" height="30" width="40" /></a>
-<a href="https://fb.com/muhammad abdullah" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="muhammad abdullah" height="30" width="40" /></a>
-<a href="https://instagram.com/muhammad abdullah" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="muhammad abdullah" height="30" width="40" /></a>
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Muhammad Abdullah. Full-stack developer / MERN &amp; React Native / UI/UX designer.">
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://laravel.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg" alt="laravel" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> </p>
+<p align="center">
+  <img src="assets/about.svg" width="100%" alt="I build full-stack apps for web and mobile. MERN on the web. React Native on the phone. From UI/UX design to a working backend. I&#x27;m a software engineer from Pakistan with professional experience in MERN stack development, UI/UX design and software development. My repos cover web apps, React Native mobile apps, and practice work in Java, C#, C++ and Python. Right now: learning Next.js and Chrome extension development.">
+</p>
 
-<picture>
-  <source
-    srcset="https://github-readme-stats.vercel.app/api/top-langs?username=muhammad-abdullah2000&show_icons=true&locale=en&layout=compact&theme=dark&hide=Jupyter%20Notebook,HTML,CSS,SCSS,Ruby"
-    media="(prefers-color-scheme: dark)"
-  />
-  <source
-    srcset="https://github-readme-stats.vercel.app/api/top-langs?username=muhammad-abdullah2000&show_icons=true&locale=en&layout=compact&hide=Jupyter%20Notebook,HTML,CSS,SCSS,Ruby"
-    media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
-  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=muhammad-abdullah2000&show_icons=true&locale=en&layout=compact&hide=Jupyter%20Notebook,HTML,CSS,SCSS,Ruby" />
-</picture>
+<p align="center">
+  <a href="https://www.linkedin.com/in/muhammad-abdullah-3a0490213"><img src="assets/link-1.svg" width="32%" alt="LinkedIn Muhammad Abdullah"></a>
+  <a href="https://x.com/mabdullah5833"><img src="assets/link-2.svg" width="32%" alt="X @mabdullah5833"></a>
+  <a href="mailto:mabdullah5833@gmail.com"><img src="assets/link-3.svg" width="32%" alt="Email Write to me"></a>
+</p>
 
-![Muhammad Abdullah's GitHub stats](https://github-readme-stats.vercel.app/api?username=muhammad-abdullah2000&show_icons=true&hide=contribs,prs&cache_seconds=86400&theme=codeSTACKr)
+<p align="center">
+  <img src="assets/header-work.svg" width="100%" alt="Featured work">
+</p>
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Muhammad-Abdullah2000&theme&theme=highcontrast)](https://git.io/streak-stats)
+<p align="center">
+  <a href="https://github.com/Muhammad-Abdullah2000/Blood-Donation-App"><img src="assets/project-1.svg" width="49%" alt="Blood-Donation-App: Blood donation management web app built with React, Express and MongoDB."></a>
+  <a href="https://github.com/Muhammad-Abdullah2000/Finance_Saas_Platform"><img src="assets/project-2.svg" width="49%" alt="Finance_Saas_Platform: Finance app for keeping track of transactions and accounts."></a>
+  <a href="https://github.com/Muhammad-Abdullah2000/FYP-Mobile"><img src="assets/project-3.svg" width="49%" alt="FYP-Mobile: Blogging mobile app built with React Native, Expo and GraphQL."></a>
+  <a href="https://github.com/Muhammad-Abdullah2000/CUI-Alumni-Portal"><img src="assets/project-4.svg" width="49%" alt="CUI-Alumni-Portal: Alumni portal built with Next.js, Express, Node.js and MongoDB."></a>
+</p>
+
+<p align="center">
+  <img src="assets/tools.svg" width="100%" alt="Tools I use: js, ts, react, nextjs, nodejs, express, mongodb, mysql, redux, tailwind, firebase, figma">
+</p>
+
+<p align="center">
+  <img src="profile/city-3d.svg" width="100%" alt="Muhammad-Abdullah2000's last 12 months of contributions as an animated 3D city, one building per day, with commits, pull requests, stars, forks, repos, best streak and top languages. Updated daily.">
+</p>
+
+<p align="center">
+  <img src="profile/fish.svg" width="100%" alt="Fish tank: a fish swims through the empty days of Muhammad-Abdullah2000's contribution graph and eats the food in them, while every day with contributions stays. Updated daily.">
+</p>

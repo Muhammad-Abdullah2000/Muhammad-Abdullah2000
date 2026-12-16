@@ -1,0 +1,27 @@
+{
+  "username": "Muhammad-Abdullah2000",
+  "name": "Muhammad Abdullah",
+  "accent": "#d7ff3c",
+  "roles": ["Full-stack developer", "MERN & React Native", "UI/UX designer"],
+  "chips": ["software engineer", "based in Pakistan"],
+  "headlines": [
+    "I build full-stack apps for web and mobile.",
+    "MERN on the web. React Native on the phone.",
+    "From UI/UX design to a working backend."
+  ],
+  "about": "I'm a software engineer from Pakistan with professional experience in MERN stack development, UI/UX design and software development. My repos cover web apps, React Native mobile apps, and practice work in Java, C#, C++ and Python.",
+  "now": "learning Next.js and Chrome extension development.",
+  "links": [
+    {"kind": "linkedin", "label": "LinkedIn", "handle": "Muhammad Abdullah", "url": "https://www.linkedin.com/in/muhammad-abdullah-3a0490213"},
+    {"kind": "x", "label": "X", "handle": "@mabdullah5833", "url": "https://x.com/mabdullah5833"},
+    {"kind": "email", "label": "Email", "handle": "Write to me", "url": "mailto:mabdullah5833@gmail.com"}
+  ],
+  "work_subtitle": "things I built",
+  "projects": [
+    {"repo": "Blood-Donation-App", "description": "Blood donation management web app built with React, Express and MongoDB.", "language": "JavaScript", "language_color": "#f1e05a"},
+    {"repo": "Finance_Saas_Platform", "description": "Finance app for keeping track of transactions and accounts.", "language": "TypeScript", "language_color": "#3178c6"},
+    {"repo": "FYP-Mobile", "description": "Blogging mobile app built with React Native, Expo and GraphQL.", "language": "JavaScript", "language_color": "#f1e05a"},
+    {"repo": "CUI-Alumni-Portal", "description": "Alumni portal built with Next.js, Express, Node.js and MongoDB.", "language": "JavaScript", "language_color": "#f1e05a"}
+  ],
+  "tools": ["js", "ts", "react", "nextjs", "nodejs", "express", "mongodb", "mysql", "redux", "tailwind", "firebase", "figma"]
+}
